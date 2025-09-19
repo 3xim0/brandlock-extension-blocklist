@@ -1,0 +1,12 @@
+{
+  "scriptsData": [
+    {
+      "status": "blocked",
+      "timestamp": 1758275642761,
+      "url": "chrome-extension://lohhplmkdhkajoccbdidbabdjkijhgpc/blueprint-select.css"
+    }
+  ],
+  "exportDate": "2025-09-19T10:11:22.992Z",
+  "version": "2.0",
+  "exportedBy": "enhanced-script-blocker"
+}
